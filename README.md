@@ -2,8 +2,8 @@
 
  <div>
    <a href="https://github.com/Daisy-PS">
-   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Daisy-PS&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Daisy-PS&layout=compact&langs_count=6&theme=midnight-purple"/>
+   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Daisy-PS&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true"/></a> 
+   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Daisy-PS&layout=compact&langs_count=6&theme=midnight-purple"/></a> 
 </div>
     
 <div style="display: inline_block"><br>
